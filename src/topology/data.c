@@ -976,7 +976,7 @@ static int parse_tuple_sets(snd_config_t *cfg,
 {
 	snd_config_iterator_t i, next;
 	snd_config_t *n;
-	const char *id;
+	const char *id = NULL;
 	unsigned int num_tuple_sets = 0;
 	int err;
 

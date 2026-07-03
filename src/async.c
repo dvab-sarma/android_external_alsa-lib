@@ -152,7 +152,7 @@ int snd_async_del_handler(snd_async_handler_t *handler)
 	int err = 0, err2 = 0;
 	assert(handler);
 	if (handler->type != SND_ASYNC_HANDLER_GENERIC) {
-		struct list_head *alist;
+		struct list_head *alist = NULL;
 		switch (handler->type) {
 #ifdef BUILD_PCM
 		case SND_ASYNC_HANDLER_PCM:
